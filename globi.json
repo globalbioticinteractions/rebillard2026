@@ -1,5 +1,5 @@
 { 
   "_comment": "Sample GloBI dataset descriptor. See http://github.com/globalbioticinteractions for more information.",
-  "citation": "Jorrit H. Poelen. 2014. Species associations manually extracted from literature.",
+  "citation": "Rebillard, A., Jannel, A., Marchetti, L. et al. Early Permian terrestrial apex predator regurgitalite indicates opportunistic feeding behaviour. Sci Rep 16, 1087 (2026). https://doi.org/10.1038/s41598-025-33381-0",
   "deprecated": false
 }
